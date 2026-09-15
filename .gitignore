@@ -47,6 +47,11 @@ Thumbs.db
 .env.local
 .env.*.local
 
+# direnv / Nix dev shell cache
+.direnv/
+result
+result-*
+
 # Log files
 *.log
 logs/
