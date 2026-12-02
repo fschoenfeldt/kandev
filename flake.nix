@@ -27,7 +27,7 @@
           # major/minor versions the repo depends on are what is pinned here.
           miseTools = [
             nodejs
-            pkgs.pnpm
+            pnpm
             pkgs.go_1_26
             pkgs.jq
             pkgs.ripgrep
