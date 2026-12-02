@@ -194,6 +194,8 @@ endif
 .PHONY: dev
 dev: doctor
 	# POSIX-only (cp/exec): on Windows run from Git Bash/MSYS, like `make start`.
+	@echo "Syncing web dependencies..."
+	@cd $(APPS_DIR) && $(PNPM) install --frozen-lockfile
 	@echo "Building dev launcher..."
 	@$(MAKE) -C $(BACKEND_DIR) build-kandev
 	@cp $(BACKEND_DIR)/bin/kandev$(EXE) $(BACKEND_DIR)/bin/kandev-launcher$(EXE)
